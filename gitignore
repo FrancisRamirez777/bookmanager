@@ -1,0 +1,11 @@
+# Archivos de prueba y de editor
+test.php
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Copias con credenciales reales (por si guardas una versión de producción)
+config/database.prod.php
